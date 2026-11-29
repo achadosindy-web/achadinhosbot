@@ -1,5 +1,12 @@
 [
  {
+  "nome": "Pijama Feminino Americano Longo Estampado Conjunto Manga...",
+  "loja": "Shopee",
+  "preco": 38.9,
+  "preco_antes": 0,
+  "quando": "2026-11-29T14:10-03:00"
+ },
+ {
   "nome": "Kit Potes Mantimentos Vidro Herméticos Com Tampa Bambu Al...",
   "loja": "Shopee",
   "preco": 52.42,
@@ -75,12 +82,5 @@
   "preco": 73.87,
   "preco_antes": 160.59,
   "quando": "2026-11-11T15:14-03:00"
- },
- {
-  "nome": "Tênis de Corrida Ultraleves Profissionais com Placa de Ca...",
-  "loja": "Shopee",
-  "preco": 84.68,
-  "preco_antes": 169.36,
-  "quando": "2026-11-11T14:30-03:00"
  }
 ]
