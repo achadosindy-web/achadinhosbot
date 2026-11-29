@@ -1,5 +1,12 @@
 [
  {
+  "nome": "TANGLE TEEZER - ESCOVA DE CABELO DESEMBARAÇADORA THE ORIG...",
+  "loja": "Amazon",
+  "preco": 49.99,
+  "preco_antes": 85.0,
+  "quando": "2026-11-29T16:58-03:00"
+ },
+ {
   "nome": "Pijama Feminino Americano Longo Estampado Conjunto Manga...",
   "loja": "Shopee",
   "preco": 38.9,
@@ -75,12 +82,5 @@
   "preco": 559.0,
   "preco_antes": 699.0,
   "quando": "2026-11-11T17:00-03:00"
- },
- {
-  "nome": "Macacão Fitness Feminino Flare Costa Nua Trançado Decote...",
-  "loja": "Shopee",
-  "preco": 73.87,
-  "preco_antes": 160.59,
-  "quando": "2026-11-11T15:14-03:00"
  }
 ]
