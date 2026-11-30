@@ -1,5 +1,12 @@
 [
  {
+  "nome": "Sapateira 4 ou 5 Andares Multiuso Desmontável Organizador...",
+  "loja": "Shopee",
+  "preco": 18.98,
+  "preco_antes": 49.95,
+  "quando": "2026-11-30T12:04-03:00"
+ },
+ {
   "nome": "TÁ BARATA DEMAIS ESSA QNED MINI LED DA LG",
   "loja": "Mercado Livre",
   "preco": 2133.0,
@@ -75,12 +82,5 @@
   "preco": 14.99,
   "preco_antes": 49.97,
   "quando": "2026-11-18T13:50-03:00"
- },
- {
-  "nome": "Samsung Smart TV 75\" Mini LED 4K M75H + Soundbar Samsung...",
-  "loja": "Amazon",
-  "preco": 4850.0,
-  "preco_antes": 0,
-  "quando": "2026-11-18T12:32-03:00"
  }
 ]
